@@ -45,6 +45,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .grow{flex-grow:1;min-height:24px}
 .btn{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:10px;font-weight:700;font-size:15px}
 .btn.dark{background:var(--ink);color:#FFF}
+.btn.light{margin-top:10px;height:48px;background:var(--soft);color:var(--ink);font-size:14px}
 /* contents */
 .pad{padding:22px 20px 28px}
 .eyebrow{font-size:12px;letter-spacing:.16em;font-weight:700}
@@ -124,6 +125,7 @@ h1{margin:4px 0 0;font-size:28px;font-weight:700}
     <div class="grow"></div>
     <a class="btn dark" href="#/contents">목차 보기
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn light" href="#/p/Install"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M12 8.5v6M9 11.5h6"/></svg>휴대폰 홈 화면에 추가하는 법</a>
   </div>
 </section>
 
@@ -2033,6 +2035,60 @@ h1{margin:4px 0 0;font-size:28px;font-weight:700}
   <div style="flex-grow: 1"></div>
   <div style="padding: 0 24px 24px">
     <a href="#/p/Guide" style="height: 48px; border-radius: 8px; background: #F3F5F9; display: flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-weight: 700; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>가이드 소개로 돌아가기</a>
+  </div>
+</div>
+</section>
+<section class="view pv" id="v-p-Install">
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 640px; box-sizing: border-box; background: #FFFFFF; font-family: 'Noto Sans KR', sans-serif; color: #15213A; display: flex; flex-direction: column">
+  <div style="display: flex; justify-content: space-between; align-items: center; height: 52px; padding: 0 20px; border-bottom: 1px solid #E3E5EA; font-size: 13px">
+    <nav aria-label="위치" style="display: flex; align-items: center; gap: 4px">
+      <a href="#/" style="display: flex; align-items: center; height: 44px; text-decoration: none; font-weight: 500">표지</a>
+      <span style="color: #A9B0BE">›</span>
+      <span style="color: #545D6E">홈 화면에 추가</span>
+    </nav>
+  </div>
+
+  <div style="padding: 20px 24px 0">
+    <div style="font-size: 12px; letter-spacing: 0.16em; font-weight: 700; color: #23408E">이용 안내</div>
+    <h1 style="margin: 4px 0 0; font-family: 'Noto Serif KR', serif; font-size: 26px; font-weight: 700">휴대폰 홈 화면에 추가하기</h1>
+    <div style="font-size: 13px; line-height: 1.65; color: #545D6E; margin-top: 6px">한 번 추가해 두면 앱처럼 아이콘을 눌러 바로 열 수 있고, 인터넷이 없을 때도 볼 수 있습니다. 새 호가 나오면 다시 추가하지 않아도 자동으로 바뀝니다.</div>
+  </div>
+
+  <div style="padding: 20px 24px 0; display: flex; flex-direction: column; gap: 14px">
+    <section style="border: 1px solid #E3E5EA; border-radius: 12px; overflow: hidden">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 12px 16px; background: #F3F5F9">
+        <h2 style="margin: 0; font-size: 17px; font-weight: 700">아이폰</h2>
+        <span style="font-size: 12px; color: #545D6E">사파리(Safari)에서</span>
+      </div>
+      <ol style="margin: 0; padding: 14px 16px 16px; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.6">
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">1</span><span>사파리로 이 가이드북을 엽니다.</span></li>
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">2</span><span>주소창 옆 <b>더보기</b>(<svg width="15" height="15" viewBox="0 0 24 24" fill="#15213A" role="img" aria-label="점 세 개 아이콘" style="vertical-align: -2px; margin: 0 1px"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>)를 누른 뒤 <b>공유</b>(<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#15213A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="공유 아이콘" style="vertical-align: -2px; margin: 0 1px"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11v9h12v-9"/></svg>)를 누릅니다.<br><span style="font-size: 12.5px; color: #545D6E">화면 아래에 공유 버튼이 바로 보이면 그것을 누르면 됩니다.</span></span></li>
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">3</span><span>목록을 아래로 내려 <b>‘홈 화면에 추가’</b>를 누릅니다.</span></li>
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">4</span><span><b>‘웹 앱으로 열기’</b>가 켜져 있는지 확인하고 오른쪽 위 <b>‘추가’</b>를 누릅니다.</span></li>
+      </ol>
+    </section>
+
+    <section style="border: 1px solid #E3E5EA; border-radius: 12px; overflow: hidden">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 12px 16px; background: #F3F5F9">
+        <h2 style="margin: 0; font-size: 17px; font-weight: 700">안드로이드</h2>
+        <span style="font-size: 12px; color: #545D6E">크롬(Chrome)에서</span>
+      </div>
+      <ol style="margin: 0; padding: 14px 16px 16px; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.6">
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">1</span><span>크롬으로 이 가이드북을 엽니다.</span></li>
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">2</span><span>오른쪽 위 <b>메뉴</b>(<svg width="15" height="15" viewBox="0 0 24 24" fill="#15213A" role="img" aria-label="점 세 개 아이콘" style="vertical-align: -2px; margin: 0 1px"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>)를 누릅니다.</span></li>
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">3</span><span><b>‘홈 화면에 추가’</b>를 누릅니다.<br><span style="font-size: 12.5px; color: #545D6E">메뉴에 ‘앱 설치’가 보이면 그것을 눌러도 됩니다.</span></span></li>
+        <li style="display: flex; gap: 10px"><span style="flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #23408E; color: #FFFFFF; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px">4</span><span><b>‘설치’</b>를 고른 뒤 한 번 더 <b>‘설치’</b>를 누릅니다.<br><span style="font-size: 12.5px; color: #545D6E">‘바로가기 만들기’보다 ‘설치’가 앱처럼 열립니다.</span></span></li>
+      </ol>
+    </section>
+
+    <div style="padding: 12px 14px; border-radius: 10px; background: #FFF8F4; border: 1px solid #F6D8CB; font-size: 13px; line-height: 1.65; color: #39435A">
+      <b style="color: #C2410C">카카오톡에서 링크를 열었다면</b><br>카카오톡 안의 화면에서는 홈 화면에 추가할 수 없습니다. 화면의 메뉴 버튼에서 ‘다른 브라우저로 열기’(아이폰은 ‘Safari로 열기’)를 눌러 사파리나 크롬으로 연 뒤 따라 해 주세요.
+    </div>
+  </div>
+
+  <div style="flex-grow: 1"></div>
+  <div style="padding: 20px 24px 24px">
+    <a href="#/" style="height: 48px; border-radius: 8px; background: #F3F5F9; display: flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; font-weight: 700; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>표지로 돌아가기</a>
   </div>
 </div>
 </section>
