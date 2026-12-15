@@ -101,6 +101,17 @@ h1{margin:4px 0 0;font-size:28px;font-weight:700}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:#FFF;font-size:13px;padding:10px 16px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:60}
 .toast.on{opacity:1}
 </style>
+<script>
+// 방문 집계 (GoatCounter, 쿠키 없음). 화면이 바뀔 때마다 #/주소 단위로 한 번씩 셉니다.
+window.goatcounter = { no_onload: true, no_events: true };
+function gcCount() {
+  var g = window.goatcounter, v = document.querySelector('.view.on');
+  if (!g || !g.count || !v) return;
+  var h = v.querySelector('h1, h2');
+  g.count({ path: location.pathname + (location.hash || '#/'), title: h ? h.textContent.trim() : document.title });
+}
+</script>
+<script data-goatcounter="https://heyguide.goatcounter.com/count" async src="https://gc.zgo.at/count.js" onload="gcCount()"></script>
 </head>
 <body>
 <div class="app">
@@ -2082,6 +2093,7 @@ function route() {
   } else if (h.startsWith('p/') && document.getElementById('v-p-' + h.slice(2))) show('p-' + h.slice(2));
   else if (h === 'contents') show('contents');
   else show('home');
+  gcCount();
 }
 document.addEventListener('click', e => {
   const seg = e.target.closest('.seg button');

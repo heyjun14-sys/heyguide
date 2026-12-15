@@ -10,6 +10,8 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  // 방문 집계(GoatCounter)는 저장하지 않고 그대로 보냄
+  if (/(^|\.)goatcounter\.com$|(^|\.)zgo\.at$/.test(url.hostname)) return;
   // 페이지·데이터: 온라인이면 최신, 오프라인이면 저장본
   if (req.mode === 'navigate' || url.pathname.endsWith('.html')) {
     e.respondWith(fetch(req, { cache: 'no-store' }).then(r => { const c = r.clone(); caches.open(CACHE).then(x => x.put(req, c)); return r; })
